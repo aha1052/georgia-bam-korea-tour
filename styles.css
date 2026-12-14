@@ -14,3 +14,8 @@ body{margin:0;background:#f3f4f6;color:#1d2329;font-family:-apple-system,BlinkMa
   .top-link{right:14px;bottom:14px}
 }
 @media print{.mobile-toc,.top-link{display:none!important}}
+
+/* Business plan editorial layout */
+.report-section{scroll-margin-top:90px}.hero{padding-top:30px;padding-bottom:30px}.hero-meta{margin-top:14px}.hero-meta span{background:none;padding:0;color:#6b7280}.financial th:not(:first-child),.financial td:not(:first-child){text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.financial td:first-child,.financial th:first-child{text-align:left}.unit{margin-bottom:0!important}.transaction{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}.transaction>div{border:1px solid #e5e7eb;border-radius:8px;padding:14px}.transaction p{font-size:14px;margin:6px 0}.report-section a{color:#23443b;overflow-wrap:anywhere}.report-section table{overflow-wrap:break-word}.report-section h3,.report-section h4{break-after:avoid}.report-section tr{break-inside:avoid}.report-section thead{display:table-header-group}
+@media(max-width:900px){.topbar-inner{flex-wrap:wrap;gap:6px;padding:8px 14px}.actions{flex-wrap:wrap;gap:5px}.btn{padding:5px 8px}.transaction{grid-template-columns:1fr}.report-section{scroll-margin-top:130px}.financial td:not(:first-child),.financial th:not(:first-child){min-width:85px}.financial td:first-child{min-width:150px}}
+@media print{.hero{padding:0 0 14px}.report-section h2{page-break-before:auto;break-after:avoid}.report-section{break-inside:auto;padding:12px 0}.report-section table{display:table;overflow:visible;font-size:10px}.financial td,.financial th{min-width:0;padding:5px 6px}.transaction{break-inside:avoid}.report-section a{color:inherit}}
